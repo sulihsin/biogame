@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>我是生物嗎？</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div id="scoreboard">
+      <span>答對：<span id="right-count">0</span></span>
+      <span style="margin-left:40px;">答錯：<span id="wrong-count">0</span></span>
+    </div>
+    <h1>我是生物嗎？</h1>
+    <div id="start-screen">
+      <button id="start-btn">START</button>
+    </div>
+    <div id="game-screen" style="display:none;">
+      <div id="image-box"></div>
+      <div id="word"></div>
+      <div id="choices">
+        <img src="images/correct.png" alt="O" id="btn-o" class="choice-btn">
+        <img src="images/fault.png" alt="X" id="btn-x" class="choice-btn">
+      </div>
+      <div id="result"></div>
+      <button id="next-btn" style="display:none;">下一題</button>
+    </div>
+  </div>
+  <audio id="audio-correct" src="correct.mp3"></audio>
+  <audio id="audio-fault" src="fault.mp3"></audio>
+  <script src="game.js"></script>
+</body>
+</html>

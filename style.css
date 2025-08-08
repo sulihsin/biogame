@@ -1,0 +1,154 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+body {
+  width: 100vw;
+  height: 100vh;
+  min-height: 100vh;
+  min-width: 100vw;
+  overflow: hidden;
+  background: #f2f2f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container {
+  width: 98vw;
+  height: 96vh;
+  max-width: 450px;
+  max-height: 800px;
+  min-width: 270px;
+  min-height: 380px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 2px 12px #aaa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 2vh 2vw 1vh 2vw;
+  box-sizing: border-box;
+}
+#scoreboard {
+  font-size: 1.05em;
+  margin-bottom: 0.7em;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 2.1em;
+  margin-top: 0.6em;
+}
+h1 {
+  color: #d7263d;
+  font-size: 2.1em;
+  margin: 0.1em 0 0.3em 0;
+  letter-spacing: 0.08em;
+}
+#start-screen,
+#game-screen {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#word {
+  font-size: 2em;
+  margin: 0.9em 0 0.45em 0;
+  min-height: 2em;
+  word-break: break-all;
+}
+#image-box img {
+  max-width: 25vw;
+  max-height: 18vh;
+  min-width: 60px;
+  min-height: 40px;
+  border-radius: 7px;
+  box-shadow: 0 1px 7px #bbb;
+  background: #eee;
+  margin-bottom: 0.3em;
+}
+#choices {
+  margin: 1.2em 0 0.7em 0;
+  display: flex;
+  justify-content: center;
+  gap: 3vw;
+}
+.choice-btn {
+  width: 18vw;
+  max-width: 80px;
+  min-width: 44px;
+  height: 18vw;
+  max-height: 80px;
+  min-height: 44px;
+  cursor: pointer;
+  transition: transform 0.065s;
+  border-radius: 50%;
+  background: #fafafa;
+  border: 2px solid #ddd;
+  object-fit: contain;
+}
+.choice-btn:active {
+  transform: scale(0.93);
+}
+#result {
+  font-size: 1.15em;
+  margin: 0.7em 0 0.2em 0;
+  min-height: 1.6em;
+  height: 1.6em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#next-btn {
+  background: #d7263d;
+  color: #fff;
+  border: none;
+  padding: 0.75em 2.2em;
+  margin: 0.7em auto 0 auto;
+  border-radius: 7px;
+  font-size: 1.08em;
+  cursor: pointer;
+  letter-spacing: 0.08em;
+  transition: background 0.13s;
+  display: block;
+  min-width: 90px;
+}
+#next-btn:active {
+  background: #a51b2d;
+}
+@media (max-width: 600px), (max-height: 520px) {
+  .container {
+    max-width: 99vw;
+    max-height: 99vh;
+    padding: 1vh 1vw 1vh 1vw;
+  }
+  #word {
+    font-size: 1.25em;
+    margin: 0.7em 0 0.25em 0;
+  }
+  #scoreboard {
+    font-size: 1em;
+    gap: 1.2em;
+  }
+  #image-box img {
+    max-width: 40vw;
+    max-height: 14vh;
+    min-width: 36px;
+    min-height: 24px;
+  }
+  .choice-btn {
+    width: 14vw;
+    max-width: 60px;
+    min-width: 28px;
+    height: 14vw;
+    max-height: 60px;
+    min-height: 28px;
+  }
+}
+@media (max-width: 400px), (max-height: 400px) {
+  h1 { font-size: 1.1em;}
+  #word { font-size: 1em;}
+  #scoreboard { font-size: 0.96em;}
+}
